@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+.pytest_cache/
+data/raw/*.zip
+frontend/node_modules/
+frontend/dist/
+frontend/npm-install.log
+# ML model artifacts & large datasets
+ml/artifacts/
+data/raw/
+data/processed/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+*.parquet
+*.csv
+*.log

@@ -1,0 +1,25 @@
+{
+  "available": true,
+  "source": "open-meteo",
+  "stale": false,
+  "fallback_reason": null,
+  "fetched_at": "2026-12-10T11:44:10Z",
+  "observed_at": "2026-12-10T17:00",
+  "location": {
+    "name": "Hubballi",
+    "lat": 15.3647,
+    "lon": 75.124,
+    "timezone": "Asia/Kolkata"
+  },
+  "weather_main": "Clouds",
+  "temp_c": 30.5,
+  "rain_1h": 0.0,
+  "snow_1h": 0.0,
+  "clouds_all": 51.0,
+  "humidity": 21,
+  "wind_kph": 11.2,
+  "wmo_code": 2,
+  "wmo_text": "Partly cloudy",
+  "note": "Live weather for Hubballi from Open-Meteo. This is weather only: the app has no live road sensors or GPS feeds.",
+  "_fetched_epoch": 1796903050.6269763
+}
